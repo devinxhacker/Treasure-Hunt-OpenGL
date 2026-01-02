@@ -1,0 +1,121 @@
+# depslib dependency file v1.0
+1731483617 source:g:\my drive\classroom\subjects\sy sem3\subjects\computer graphics\project\main.cpp
+	"gba.h"
+	"players.h"
+	"start.h"
+	<windows.h>
+	<mmsystem.h>
+	<iostream>
+	"key_handler.h"
+	"textgen.h"
+
+1730645558 g:\my drive\classroom\subjects\sy sem3\subjects\computer graphics\project\charac.h
+	<GL/glut.h>
+	<string>
+
+1730615981 g:\my drive\classroom\subjects\sy sem3\subjects\computer graphics\project\assets.h
+	<GL/glut.h>
+	<math.h>
+	"charac.h"
+	<cstdlib>
+	<cstdlib>
+
+1731154243 g:\my drive\classroom\subjects\sy sem3\subjects\computer graphics\project\gba.h
+	"assets.h"
+	"start.h"
+	"greenleaf.h"
+	"players.h"
+	"house_inner.h"
+	"old_library.h"
+	"snowland.h"
+	"charac.h"
+	"textgen.h"
+	"sandstrom.h"
+	<GL/glut.h>
+	<string.h>
+	<math.h>
+	"key_handler.h"
+
+1731483503 g:\my drive\classroom\subjects\sy sem3\subjects\computer graphics\project\greenleaf.h
+	"players.h"
+	<GL/glut.h>
+	"assets.h"
+	<math.h>
+	"textgen.h"
+
+1731484567 g:\my drive\classroom\subjects\sy sem3\subjects\computer graphics\project\players.h
+	<GL/glut.h>
+	"assets.h"
+	"gba.h"
+	<string>
+
+1730650681 g:\my drive\classroom\subjects\sy sem3\subjects\computer graphics\project\start.h
+	<GL/glut.h>
+	<iostream>
+	"charac.h"
+	"players.h"
+	"gba.h"
+	"textgen.h"
+	"stb_image.h"
+
+1731482984 g:\my drive\classroom\subjects\sy sem3\subjects\computer graphics\project\house_inner.h
+	<GL/glut.h>
+	"players.h"
+	"assets.h"
+	<math.h>
+	<string.h>
+	"textgen.h"
+
+1731434088 g:\my drive\classroom\subjects\sy sem3\subjects\computer graphics\project\old_library.h
+	<GL/glut.h>
+	"players.h"
+	"assets.h"
+	<math.h>
+	"textgen.h"
+	"key_handler.h"
+	<iostream>
+
+1730644284 g:\my drive\classroom\subjects\sy sem3\subjects\computer graphics\project\sandstrom.h
+	<GL/glut.h>
+	"players.h"
+	"assets.h"
+	<math.h>
+	"textgen.h"
+
+1731484992 g:\my drive\classroom\subjects\sy sem3\subjects\computer graphics\project\snowland.h
+	<GL/glut.h>
+	"players.h"
+	"assets.h"
+	<math.h>
+	"textgen.h"
+
+1731154243 g:\my drive\classroom\subjects\sy sem3\subjects\computer graphics\project\textgen.h
+	<string>
+	<vector>
+	<GL/gl.h>
+	<GL/glut.h>
+	"charac.h"
+
+1730609178 g:\my drive\classroom\subjects\sy sem3\subjects\computer graphics\project\stb_image.h
+	"stb_image.h"
+	<stdio.h>
+	<stdlib.h>
+	<stdarg.h>
+	<stddef.h>
+	<stdlib.h>
+	<string.h>
+	<limits.h>
+	<math.h>
+	<stdio.h>
+	<assert.h>
+	<stdint.h>
+	<emmintrin.h>
+	<intrin.h>
+	<arm_neon.h>
+
+1731155970 g:\my drive\classroom\subjects\sy sem3\subjects\computer graphics\project\key_handler.h
+	<iostream>
+	"gba.h"
+	"players.h"
+	"start.h"
+
